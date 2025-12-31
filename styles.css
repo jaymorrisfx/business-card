@@ -1,0 +1,33 @@
+body {
+    margin: 20px;
+    
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #f4452eec;
+    color: white;
+    border-bottom: 6px solid #421bde;
+        
+   
+}
+img{
+    border-radius: 35px;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+
+
